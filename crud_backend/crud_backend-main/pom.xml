@@ -32,7 +32,6 @@
     <maven.compiler.target>17</maven.compiler.target>
 </properties>
 
-	<dependencies>
 		<dependencies>
     <dependency>
         <groupId>org.springframework.boot</groupId>
@@ -69,9 +68,6 @@
         <scope>test</scope>
     </dependency>
 </dependencies>
-
-
-	</dependencies>
 
 	<build>
 		<plugins>
